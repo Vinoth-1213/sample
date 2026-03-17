@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Teacher</title>
+<style>
+body { font-family: Arial; margin:0; background:#eef2f7; }
+header { background:#2c3e50; color:white; padding:15px; text-align:center; }
+.sidebar {
+  width:220px; height:100vh; position:fixed; background:#34495e; padding-top:20px;
+}
+.sidebar a {
+  display:block; color:white; padding:12px; text-decoration:none;
+}
+.sidebar a:hover { background:#1abc9c; }
+.main {
+  margin-left:230px; padding:20px;
+}
+.card {
+  background:white; padding:20px; margin-bottom:20px; border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+button { padding:10px; background:#3498db; color:white; border:none; }
+input, textarea { width:100%; padding:10px; margin:5px 0; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Teacher Admin Panel</h1>
+</header>
+
+<div class="sidebar">
+  <a href="#dashboard">Dashboard</a>
+  <a href="#addTopic">Add Topic</a>
+  <a href="#addNotes">Add Notes</a>
+  <a href="#students">Students</a>
+  <a href="#logout">Logout</a>
+</div>
+
+<div class="main">
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="card">
+<h2>Dashboard</h2>
+<p>Total Students: 120</p>
+<p>Total Topics: 10</p>
+<p>Total Notes Pages: 40</p>
+</div>
+
+<!-- ADD TOPIC -->
+<div id="addTopic" class="card">
+<h2>Add New Topic</h2>
+<input type="text" placeholder="Topic Name (e.g., NumPy)">
+<textarea placeholder="Short Description"></textarea>
+<button>Add Topic</button>
+</div>
+
+<!-- ADD NOTES -->
+<div id="addNotes" class="card">
+<h2>Add Notes Page</h2>
+<input type="text" placeholder="Topic Name">
+<input type="text" placeholder="Page Title">
+<textarea placeholder="Write Notes Content Here..."></textarea>
+<button>Upload Notes</button>
+</div>
+
+<!-- STUDENTS -->
+<div id="students" class="card">
+<h2>Students List</h2>
+<ul>
+  <li>Student 1</li>
+  <li>Student 2</li>
+  <li>Student 3</li>
+</ul>
+</div>
+
+<!-- LOGOUT -->
+<div id="logout" class="card">
+<h2>Logout</h2>
+<button>Logout</button>
+</div>
+
+</div>
+
+</body>
+</html>
+
+
+<!-- ================== ADVANCED FEATURES YOU CAN ADD ==================
+1. Connect with Python Flask backend
+2. Save topics in database
+3. Upload PDF notes
+4. Add video lessons
+5. Add quiz system
+6. Track student progress
+================================================================== -->
